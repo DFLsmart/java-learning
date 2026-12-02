@@ -25,7 +25,7 @@ public class VariableDemo2
         System.out.println("i = " + i);
 
         // 定义一个long类型的变量
-        long l = 10;
+        long l = 10L;
         System.out.println("l = " + l);
 
         // 定义一个float类型的变量
