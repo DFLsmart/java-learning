@@ -2,25 +2,23 @@ import java.util.Scanner;
 
 public class VariableDemo3 {
     public static void main(String[] args) {
-    /*
-     键盘录入：
-    *     第一步：找到Scanner 这个打工人
-    *     第二部： 让Scanner干活
-    * */
+
+        /*
+         * 键盘录入：
+         * 第一步：找到 Scanner 这个打工人
+         * 第二步：让 Scanner 干活
+         */
+
+        // 第一步：找到打工人（创建 Scanner 对象）
         Scanner sc = new Scanner(System.in);
+
+        // 第二步：让打工人干活
         System.out.println("请输入你的姓名：");
-        String name = sc.nextLine();
+        String name = sc.next();
+
         System.out.println("请输入你的年龄：");
         int age = sc.nextInt();
-        System.out.println("请输入你的身高：");
-        double height = sc.nextDouble();
-        System.out.println("请输入你的性别：");
-        char gender = sc.next().charAt(0);
-        System.out.println("请输入你的是否 married：");
-        boolean isMarried = sc.nextBoolean();
 
-        System.out.println("姓名：" + name + ", 年龄：" + age + ", 身高：" + height + ", 性别：" + gender + ", 是否 married：" + isMarried);
-
+        System.out.println("你好，" + name + "，你今年 " + age + " 岁");
     }
-
 }
