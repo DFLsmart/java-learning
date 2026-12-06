@@ -6,7 +6,7 @@ public class VariableDemo6 {
         byte result = (byte)(s1 + s2);
         System.out.println(result);
 
-        //修改方案二：    不进行类型转换
+        //修改方案二：    不进行类型转换void
         int result2 = s1+ s2;
         System.out.println(result2);
     }
