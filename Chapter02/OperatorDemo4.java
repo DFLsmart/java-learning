@@ -1,4 +1,4 @@
-public class OpeartorDemo4 {
+public class OperatorDemo4 {
     public static void main(String[] args) {
         /*
         * =  直接赋值
